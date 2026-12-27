@@ -67,7 +67,7 @@ config = {
 
 m = Memory.from_config(config)
 m.add("I prefer dark mode and concise responses.", user_id="alice")
-results = m.search("UI preferences", user_id="alice")
+results = m.search("UI preferences", filters={"user_id": "alice"}, top_k=5)
 ```
 
 ### Configuration Parameters
