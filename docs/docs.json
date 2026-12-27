@@ -222,6 +222,7 @@
                               "components/vectordbs/dbs/upstash-vector",
                               "components/vectordbs/dbs/vectorize",
                               "components/vectordbs/dbs/vertex-ai",
+                              "components/vectordbs/dbs/firestore",
                               "components/vectordbs/dbs/weaviate",
                               "components/vectordbs/dbs/faiss",
                               "components/vectordbs/dbs/langchain",
